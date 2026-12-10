@@ -1,10 +1,10 @@
 # 직장인 눈치 논쟁 (office-debate)
 
-앱팩(AppPack) 스낵 시리즈 — 회식·술자리, 축의금·경조사, 연차·칼퇴, 점심·카페·단톡방에서
+앱팩(AppFac) 스낵 시리즈 — 회식·술자리, 축의금·경조사, 연차·칼퇴, 점심·카페·단톡방에서
 실제로 판이 갈리는 상황 60개를 양쪽 입장과 꼬리 질문으로 넘겨 보는 모바일 퍼스트 웹앱입니다.
 
 - 배포: https://office-debate.pages.dev (Cloudflare Pages, 앱팩 공용 계정)
-- 포탈: https://apppack.pages.dev
+- 포탈: https://appfac.pages.dev
 - 시리즈: https://mbti-debate.pages.dev · https://love-debate.pages.dev
 
 ## 기능
