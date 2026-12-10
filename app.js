@@ -327,6 +327,16 @@
     }
   }, { passive: true });
 
+  /* ── 게임 방법 시트 ───────────────────── */
+  (function () {
+    var m = document.getElementById('helpModal');
+    if (!m) return;
+    var o = document.getElementById('helpBtn'), c = document.getElementById('helpClose');
+    if (o) o.addEventListener('click', function () { if (m.showModal) m.showModal(); else m.setAttribute('open',''); });
+    if (c) c.addEventListener('click', function () { if (m.close) m.close(); else m.removeAttribute('open'); });
+    m.addEventListener('click', function (e) { if (e.target === m && m.close) m.close(); });
+  })();
+
   /* ── 시작 ─────────────────────────────── */
   load();
   buildFilters();
